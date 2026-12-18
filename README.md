@@ -1,7 +1,7 @@
 # my-first-analysis
 Practice repository for learning Git and GitHub.
 
-Writing good commit messages
+**Writing good commit messages**
 
 Your commit message is a note to your future self and anyone else reading your repo. Spend five extra seconds to make it clear.
 
