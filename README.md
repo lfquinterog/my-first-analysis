@@ -19,6 +19,9 @@ Remove unused import statements
 Many teams also use prefixes to make history easy to scan. Here are prefixes that work well for data analytics:
 
 • data: for data cleaning or transformation (e.g., data: remove null values from customer dataset)
+
 • viz: for visualization changes (e.g., viz: update bar chart axis labels)
+
 • fix: for bug fixes (e.g., fix: correct date parsing error)
+
 • docs: for documentation changes (e.g., docs: add data source to README)
